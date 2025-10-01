@@ -1,0 +1,205 @@
+{
+  "files.autoSave": "onWindowChange",
+  // auto reformat code on save
+  "editor.formatOnSave": true,
+  // auto organize imports
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "always",
+    "source.sortImports": "always",
+  },
+  "editor.fontSize": 18,
+  "explorer.confirmDelete": false,
+  "git.confirmSync": false,
+  "files.associations": {
+    "*.vue": "vue"
+  },
+  // vim 配置
+  "vim.easymotion": true,
+  "vim.leader": "<space>",
+  // "vim.easymotionKeys": "asdfghjklqwertyuiopzxcvbnm", // 使用默认字符配置
+  "vim.hlsearch": true, // 高亮搜索内容
+  // 是否允许 VS Code 原生快捷键与 Vim 快捷键共存
+  // 设为 false 时，Vim 会拦截大部分快捷键（如 Ctrl+C/Ctrl+V）
+  "vim.useCtrlKeys": true,
+  // 是否在插入模式下使用 VS Code 原生的快捷键（如 Ctrl+S 保存）
+  "vim.insertModeKeyBindings": [
+    {
+      "before": [
+        "b",
+        "b"
+      ],
+      "after": [
+        "<Esc>"
+      ]
+    },
+    {
+      "before": [
+        "<C-c>"
+      ],
+      "commands": [
+        "editor.action.clipboardCopyAction"
+      ],
+    },
+    {
+      "before": [
+        "<C-x>"
+      ],
+      "commands": [
+        "editor.action.clipboardCutAction"
+      ],
+    },
+    {
+      "before": [
+        "<C-v>"
+      ],
+      "commands": [
+        "editor.action.clipboardPasteAction"
+      ],
+    },
+  ],
+  // normal模式快捷键
+  "vim.normalModeKeyBindingsNonRecursive": [
+    // 新建文件
+    {
+      "before": [
+        "<leader>",
+        "f",
+        "n"
+      ],
+      "commands": [
+        "explorer.newFile"
+      ],
+    },
+    // 变量符号重命名
+    {
+      "before": [
+        "<leader>",
+        "v",
+        "r"
+      ],
+      "commands": [
+        "editor.action.rename"
+      ]
+    },
+    // 定义速览
+    {
+      "before": [
+        "K"
+      ],
+      "commands": [
+        "editor.action.showHover"
+      ]
+    },
+    // 转到定义
+    {
+      "before": [
+        "g",
+        "d"
+      ],
+      "commands": [
+        "editor.action.revealDefinition"
+      ]
+    },
+    // 转到引用
+    {
+      "before": [
+        "g",
+        "r"
+      ],
+      "commands": [
+        "editor.action.goToReferences"
+      ]
+    },
+    // 转到实现
+    {
+      "before": [
+        "g",
+        "i"
+      ],
+      "commands": [
+        "editor.action.goToImplementation"
+      ]
+    },
+    // 回退到上一个位置
+    {
+      "before": [
+        "g",
+        "b"
+      ],
+      "commands": [
+        "workbench.action.navigateBack"
+      ]
+    },
+    // 全局搜索文件名
+    {
+      "before": [
+        "<leader>",
+        "f",
+        "f"
+      ],
+      "commands": [
+        "workbench.action.quickOpen"
+      ]
+    },
+    // 全局搜索文字
+    {
+      "before": [
+        "<leader>",
+        "f",
+        "w"
+      ],
+      "commands": [
+        "workbench.action.findInFiles"
+      ]
+    },
+    // 关闭当前标签页
+    {
+      "before": [
+        "<leader>",
+        "c"
+      ],
+      "commands": [
+        "workbench.action.closeActiveEditor"
+      ]
+    },
+    // 退出 vscode
+    {
+      "before": [
+        "<leader>",
+        "q",
+        "a"
+      ],
+      "commands": [
+        "workbench.action.closeWindow"
+      ]
+    },
+  ],
+  // 启用增量搜索（输入 / 后实时匹配结果，类似 Neovim）
+  "vim.incsearch": true,
+  "vim.smartRelativeLine": true,
+  // 搜索时是否忽略大小写（smart 表示智能匹配：全小写时忽略，含大写时精确匹配）
+  "vim.ignorecase": true,
+  "vim.smartcase": true,
+  "vim.visualModeKeyBindingsNonRecursive": [],
+  // to improve performance
+  "extensions.experimental.affinity": {
+    "vscodevim.vim": 1
+  },
+  "editor.accessibilitySupport": "on",
+  "editor.fontFamily": "JetBrainsMono NF, 'Courier New', monospace",
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "terminal.integrated.fontSize": 16,
+  "debug.console.fontSize": 16,
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "icon": "terminal-powershell",
+      "args": [
+        "-NoExit",
+        "-Command",
+        "chcp 65001; $OutputEncoding = [Console]::OutputEncoding = [Text.UTF8Encoding]::UTF8; $env:TERM='xterm'",
+      ]
+    },
+  },
+}
